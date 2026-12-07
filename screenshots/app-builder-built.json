@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Thornvale",
+      "hasCanvas": false,
+      "bodyTextLen": 447,
+      "bodyTextHash": "8ef0a7e2546efffa53dc24e9d2de01a37aceae8b35583350bf13d14259a73da2",
+      "bodyTextPrefix": "A CHRONICLE OF STEEL AND SOIL Thornvale A palisade, a fort, and ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Thornvale",
+      "hasCanvas": false,
+      "bodyTextLen": 447,
+      "bodyTextHash": "8ef0a7e2546efffa53dc24e9d2de01a37aceae8b35583350bf13d14259a73da2",
+      "bodyTextPrefix": "A CHRONICLE OF STEEL AND SOIL Thornvale A palisade, a fort, and ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json",
+  "divergesFromBaseline": false,
+  "baselineReasons": []
+}
